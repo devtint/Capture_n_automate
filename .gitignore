@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Downloads
+downloads/
+*.mp4
+*.webm
+*.mkv
+
+# Captures (user-specific data)
+capture_*.json
+
+# Test files
+tiktokurl.txt
+urls.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archives
+*.zip
+
+# Logs
+*.log
+
+# Debug files
+debug_*.html
+debug_*.png

@@ -1,0 +1,14 @@
+# SSSTIK TikTok Downloader - Requirements
+# ========================================
+
+# Browser automation
+playwright>=1.40.0
+
+# HTTP client (async)
+httpx>=0.25.0
+
+# HTML parsing
+beautifulsoup4>=4.12.0
+
+# Note: After installing, run:
+# playwright install firefox

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Capture</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">🎯</span>
+        <span class="logo-text">AI Capture</span>
+      </div>
+      <div class="status-indicator" id="statusIndicator">
+        <span class="status-dot"></span>
+        <span class="status-text">Ready</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Recording Section -->
+      <section class="recording-section">
+        <div class="stats-grid" id="statsGrid">
+          <div class="stat-card">
+            <span class="stat-value" id="httpCount">0</span>
+            <span class="stat-label">HTTP Requests</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="actionCount">0</span>
+            <span class="stat-label">User Actions</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="pageCount">0</span>
+            <span class="stat-label">Pages Visited</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="duration">00:00</span>
+            <span class="stat-label">Duration</span>
+          </div>
+        </div>
+
+        <!-- Timer -->
+        <div class="timer-display" id="timerDisplay">
+          <span class="timer-value" id="timerValue">00:00:00</span>
+        </div>
+
+        <!-- Control Buttons -->
+        <div class="controls">
+          <button class="btn btn-primary btn-record" id="recordBtn">
+            <span class="btn-icon">⏺</span>
+            <span class="btn-text">Start Recording</span>
+          </button>
+          
+          <button class="btn btn-secondary btn-screenshot" id="screenshotBtn" disabled>
+            <span class="btn-icon">📷</span>
+            <span class="btn-text">Screenshot</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Export Section -->
+      <section class="export-section" id="exportSection" style="display: none;">
+        <h3 class="section-title">Export Session</h3>
+        
+        <div class="export-options">
+          <label class="checkbox-label">
+            <input type="checkbox" id="includeScreenshots" checked>
+            <span>Include Screenshots</span>
+          </label>
+        </div>
+
+        <div class="export-buttons">
+          <button class="btn btn-export" id="downloadBtn">
+            <span class="btn-icon">💾</span>
+            <span class="btn-text">Download JSON</span>
+          </button>
+          
+          <button class="btn btn-export" id="copyBtn">
+            <span class="btn-icon">📋</span>
+            <span class="btn-text">Copy to Clipboard</span>
+          </button>
+        </div>
+
+        <div class="export-info" id="exportInfo"></div>
+      </section>
+
+      <!-- Dynamic Values Preview -->
+      <section class="dynamic-values-section" id="dynamicSection" style="display: none;">
+        <h3 class="section-title">Detected Dynamic Values</h3>
+        <div class="dynamic-list" id="dynamicList"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span class="version">v1.0.0</span>
+      <span class="author">by AntiGravity</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

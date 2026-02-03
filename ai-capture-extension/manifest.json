@@ -1,0 +1,50 @@
+{
+  "manifest_version": 2,
+  "name": "AI Capture - Flow Recorder",
+  "version": "1.0.0",
+  "description": "Capture web flows (HTTP + User Actions + DOM + Screenshots) for AI-powered automation script generation",
+  "author": "AntiGravity",
+  
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "webRequest",
+    "webRequestBlocking",
+    "<all_urls>",
+    "storage",
+    "clipboardWrite",
+    "downloads"
+  ],
+
+  "background": {
+    "scripts": ["background/background.js"],
+    "persistent": true
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+
+  "browser_action": {
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    },
+    "default_title": "AI Capture",
+    "default_popup": "popup/popup.html"
+  },
+
+  "web_accessible_resources": [
+    "icons/*"
+  ]
+}
